@@ -1,6 +1,13 @@
 ## Welcome to The Mars Preserve Research
 
-Currently in BETA, we are developing AutoGrowBoxes for sustainable food and herb cultivation. By leveraging the Polygon network for its efficiency and low fees, we are creating a foundation of digital assets and NFTs to fund and track our progress.
+Thursday, October 22, 2026 7:32:27 PM ( last login update )
+
+*The 40ft High Cube Shipping Container by Mars Preserve is the ultimate all-in-one, self-contained solution for your modern growing needs. Powered by sustainable solar energy and an advanced closed-loop hydroponic system that uses 98% less water, Mars Preserve allows you to grow, thrive, and innovate efficiently. Whether you want to sustain your daily living or generate a profitable harvest, our sustainable auto grow box makes cultivation accessible anywhere.* 
+
+Learn more at github.com/marpeserve.
+
+
+
 
 ## Our Goals
 
@@ -105,8 +112,35 @@ A software insurance policy is a form of protection that ensures compensation or
 
 - **Liability Coverage**: Protection against claims arising from software defects or misuse.
 
+## Real World Assets (RWAs) 
+
+Tokenizing physical or legal assets—such as agricultural land, equipment, or machinery—and representing them on a blockchain. This allows fractional co-ownership, transparent tracking, and automated revenue sharing. 
+
+## DePIN (Decentralized Physical Infrastructure Networks) 
+
+Using token economics to crowd-fund, deploy, and operate physical hardware in the real world. Rather than a single corporation owning a giant farm or data system, hundreds of individuals host micro-nodes (like AutoGrowBoxes or shipping containers).
+
+## Agri-Tech & Smart Farming RWAs 
+
+Platforms that tokenize farmland or automated greenhouse modules. Token holders earn a share of crop harvests, while farmers get access to upfront capital without traditional bank debt.
+
+Key Strengths & Potential Hurdles
+Strengths
+
+## Low-Cost Network Choice 
+
+Building on Polygon keeps micro-transactions (like recording daily sensor readings or issuing printable NFTs) cost-effective.
+
+## Community-Driven Capital 
+
+Funding physical R&D via tokens/NFTs allows grass-roots supporters to back the project early on.
+
+## Open Innovation
+
+The CC BY-SA license encourages local makers to build their own AutoGrowBoxes, expanding the user base rapidly.
+
 ## Contact
 
 For more information, about the project and research I am starting, visit [GitHub.com/MarsPreserve](https://github.com/marspreserve) or reach out to Cody Bunnell at @Coderad32 via Github.com
 
-**Made with ❤️ by [Coderad32](https://github.com/Coderad32)** Founder of Mars Preserve Research All Rights Reserved 2025-BeyondTheViewport Creative Commons Share Alike Attribute Too.
+**Made with ❤️ by [Coderad32](https://github.com/Coderad32)** Founder of Mars Preserve Research All Rights Reserved 2025-BeyondTheViewport Creative Commons Share Alike Attribute Too. 2023-2027
