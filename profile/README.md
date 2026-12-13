@@ -6,14 +6,21 @@ Thursday, October 22, 2026 7:32:27 PM ( last login update )
 
 Learn more at github.com/marpeserve.
 
+## Giving Back To The Planet
 
+We at Mars Preserve wish to give back to the planet by producing a clean energy infrastructure project where any developer / farmer
+can join and build explore and innovate their *Auto Grow Boxes* making a difference while conserving 98% less water within the hydroponics system. Each container will be donated when the first one is built. Buy one get one donated to your cause of growing.
 
+## Our Mission
+
+** Grow Thrive Innovate ** Auto Grow Boxes Infastructure Project
 
 ## Our Goals
 
 - Develop: High-quality automated growing solutions.
 - Scale: Build a legitimate, independent organization.
 - Collaborate: Create a platform for community-driven innovation.
+- Final Product: Sell what we produced here.
 
 This project is a journey of growth and learning. We appreciate your patience as we build the infrastructure needed to bring this vision to life.
 
