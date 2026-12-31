@@ -1,15 +1,16 @@
 ## Welcome to The Mars Preserve Research
 
-Thursday, October 22, 2026 7:32:27 PM ( last login update )
+Wed Dec 30 21:57:55 MST 2026( last login update )
 
 *The 40ft High Cube Shipping Container by Mars Preserve is the ultimate all-in-one, self-contained solution for your modern growing needs. Powered by sustainable solar energy and an advanced closed-loop hydroponic system that uses 98% less water, Mars Preserve allows you to grow, thrive, and innovate efficiently. Whether you want to sustain your daily living or generate a profitable harvest, our sustainable auto grow box makes cultivation accessible anywhere.* 
 
-Learn more at github.com/marpeserve.
+Learn more at github.com/marspreserve.
 
 ## Giving Back To The Planet
 
-We at Mars Preserve wish to give back to the planet by producing a clean energy infrastructure project where any developer / farmer
-can join and build explore and innovate their *Auto Grow Boxes* making a difference while conserving 98% less water within the hydroponics system. Each container will be donated when the first one is built. Buy one get one donated to your cause of growing.
+We at Mars Preserve wish to give back to the planet by producing a clean energy infrastructure project where any developer / farmer / grower
+
+Can join and build explore and innovate their *Auto Grow Boxes* making a difference while conserving 98% less water within the hydroponics system. Each container will be donated when the first one is built. Buy one get one donated to your cause of growing.
 
 ## Our Mission
 
@@ -150,4 +151,6 @@ The CC BY-SA license encourages local makers to build their own AutoGrowBoxes, e
 
 For more information, about the project and research I am starting, visit [GitHub.com/MarsPreserve](https://github.com/marspreserve) or reach out to Cody Bunnell at @Coderad32 via Github.com
 
-**Made with ❤️ by [Coderad32](https://github.com/Coderad32)** Founder of Mars Preserve Research All Rights Reserved 2025-BeyondTheViewport Creative Commons Share Alike Attribute Too. 2023-2027
+**Made with ❤️ by [Coderad32](https://github.com/Coderad32)** Founder of Mars Preserve Research All Rights Reserved 2025-BeyondTheViewport Creative Commons Share Alike Attribute Too. 2023-2027 
+
+### Micro Wins
